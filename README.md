@@ -27,6 +27,19 @@ sudo snap refresh nightflap --edge
 
 Start it from the applications menu, or run `nightflap`. Updates arrive by themselves.
 
+### AppImage
+
+For a distribution without snap, download `nightflap-<version>-x86_64.AppImage` from the
+[latest release](https://github.com/keshavbhatt/nightflap-packaging/releases/latest), then:
+
+```sh
+chmod +x nightflap-*-x86_64.AppImage
+./nightflap-*-x86_64.AppImage
+```
+
+It needs nothing installed and runs on distributions from 2022 on (x86_64). It does not update
+itself: download the new file when a release appears.
+
 ![The clock with seconds and the date](screenshots/store/01-clock.png)
 
 ## What it does
