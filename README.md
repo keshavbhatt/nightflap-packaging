@@ -27,7 +27,7 @@ screen as a screensaver when the computer is idle.
 | | |
 |---|---|
 | ![A click on the clock shows the main actions](screenshots/store/02-bar.png) | ![The countdown](screenshots/store/03-countdown.png) |
-| ![A light theme in the 12 hour format](screenshots/store/04-light.png) | ![Themes and typefaces in Settings](screenshots/store/05-settings.png) |
+| ![The Paper theme, one of twelve](screenshots/store/04-light.png) | ![Themes and typefaces in Settings](screenshots/store/05-settings.png) |
 
 ## Help
 
