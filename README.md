@@ -8,11 +8,9 @@ take over the screen as a clock screensaver when the computer is idle. A countdo
 focus (pomodoro) timer run on the same cards.
 
 <p align="center">
-  <a href="https://snapcraft.io/nightflap"><img src="https://snapcraft.io/static/images/badges/en/snap-store-black.svg" alt="Get it from the Snap Store" height="56"></a>
-  &nbsp;
-  <a href="https://github.com/keshavbhatt/nightflap-packaging/releases/latest"><img src="https://docs.appimage.org/_images/download-appimage-banner.svg" alt="Download as an AppImage" height="56"></a>
-  &nbsp;
-  <a href="https://apps.microsoft.com/detail/9NZLVKC7KNSJ?mode=direct"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" height="56"></a>
+  <a href="https://snapcraft.io/nightflap"><img src="screenshots/badges/snap-store.png" alt="Get it from the Snap Store" height="56"></a>
+  <a href="https://github.com/keshavbhatt/nightflap-packaging/releases/latest"><img src="screenshots/badges/appimage.png" alt="Download as an AppImage" height="56"></a>
+  <a href="https://apps.microsoft.com/detail/9NZLVKC7KNSJ?mode=direct"><img src="screenshots/badges/microsoft-store.png" alt="Get it from the Microsoft Store" height="56"></a>
 </p>
 
 ## Install on Linux
