@@ -1,16 +1,17 @@
 <p align="center"><img src="screenshots/banner.png" alt="Nightflap, a flip clock for your desk"></p>
 
-# Nightflap
+# Nightflap: flip clock and screensaver for Linux
 
-A flip clock for your desk: the time on split-flap cards that really flip when a digit
-changes. Keep it in a window, in a small desk window or full screen, and let it take over the
-screen as a screensaver when the computer is idle.
+Nightflap is a flip clock for the Linux desktop: the time on split-flap cards that really flip
+when a digit changes. Keep it in a window, in a small desk window or full screen, and let it
+take over the screen as a clock screensaver when the computer is idle. A countdown timer and a
+focus (pomodoro) timer run on the same cards.
 
 <p align="center">
   <a href="https://snapcraft.io/nightflap"><img src="https://snapcraft.io/static/images/badges/en/snap-store-black.svg" alt="Get it from the Snap Store" height="56"></a>
 </p>
 
-## Install
+## Install on Linux
 
 On any Linux distribution with [snap](https://snapcraft.io/docs/installing-snapd):
 
@@ -42,7 +43,7 @@ itself: download the new file when a release appears.
 
 ![The clock with seconds and the date](screenshots/store/01-clock.png)
 
-## What it does
+## Features
 
 - **Flip clock** with a real flip animation, optional seconds and a date line, in a 12 or 24
   hour format.
