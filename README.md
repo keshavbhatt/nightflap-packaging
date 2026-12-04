@@ -1,8 +1,8 @@
 <p align="center"><img src="screenshots/banner.png" alt="Nightflap, a flip clock for your desk"></p>
 
-# Nightflap: flip clock and screensaver for Linux
+# Nightflap: flip clock and screensaver for Linux and Windows
 
-Nightflap is a flip clock for the Linux desktop: the time on split-flap cards that really flip
+Nightflap is a flip clock for the Linux and Windows desktop: the time on split-flap cards that really flip
 when a digit changes. Keep it in a window, in a small desk window or full screen, and let it
 take over the screen as a clock screensaver when the computer is idle. A countdown timer and a
 focus (pomodoro) timer run on the same cards.
@@ -11,6 +11,8 @@ focus (pomodoro) timer run on the same cards.
   <a href="https://snapcraft.io/nightflap"><img src="https://snapcraft.io/static/images/badges/en/snap-store-black.svg" alt="Get it from the Snap Store" height="56"></a>
   &nbsp;
   <a href="https://github.com/keshavbhatt/nightflap-packaging/releases/latest"><img src="https://docs.appimage.org/_images/download-appimage-banner.svg" alt="Download as an AppImage" height="56"></a>
+  &nbsp;
+  <a href="https://apps.microsoft.com/detail/9NZLVKC7KNSJ?mode=direct"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" height="56"></a>
 </p>
 
 ## Install on Linux
@@ -42,6 +44,12 @@ chmod +x nightflap-*-x86_64.AppImage
 
 It needs nothing installed and runs on distributions from 2022 on (x86_64). It does not update
 itself: download the new file when a release appears.
+
+## Install on Windows
+
+Get Nightflap from the [Microsoft Store](https://apps.microsoft.com/detail/9NZLVKC7KNSJ?mode=direct)
+(Windows 10 and 11, x64). The Store keeps it up to date. To start it when you sign in, turn on
+"Start when I log in" in its settings.
 
 ![The clock with seconds and the date](screenshots/store/01-clock.png)
 
