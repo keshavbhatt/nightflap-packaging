@@ -3,6 +3,30 @@
 All notable changes to Nightflap are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+## [1.1.0] - 2026-12-19
+
+Sleep sounds, and a calmer full screen.
+
+### Added
+- **Sleep sounds**: press M for sounds to fall asleep to. Forest rain in three kinds, distant thunder, brown noise, and a slow cello that composes itself as it plays, alone or mixed, each with its own loudness. You hear each one while you choose.
+- The sounds fade out and stop after the time you choose, or play all night. Meanwhile the clock dims when nobody has touched the computer for two minutes, and brightens when you move the pointer.
+- The cello's notes drift under the clock as they play, or behind the cards if you prefer. Shape its sound with four ready sounds and six sliders.
+- A Sleep sounds page in Settings for the notes, the thunder, the night brightness and the fade, one click away through Settings... on the Sleep sounds sheet.
+- **Keep the screen awake in full screen**: a new switch in Settings, Screen care, off at first.
+
+### Changed
+- Esc leaves full screen, and in full screen the bar has an Exit full screen button.
+- In Settings, options that have no effect at the moment are grey, the preview and the night times follow your 12 or 24 hour format, and numbers line up.
+- When a countdown ends, the line under it shows the time now as well as the time it ended.
+
+### Fixed
+- In full screen the pointer hides after three seconds at rest and is back as soon as you move it.
+- The bar no longer stays for good when the pointer is left lying on it.
+- Holding a key down no longer switches its option on and off again and again.
+- Scroll bars react at the very edge of a maximized window, and switches that are off are easier to see.
+
 ## [1.0.0] - 2026-12-04
 
 The first release.

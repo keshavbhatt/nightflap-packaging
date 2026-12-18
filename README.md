@@ -60,6 +60,8 @@ Get Nightflap from the [Microsoft Store](https://apps.microsoft.com/detail/9NZLV
 - **Countdown:** press C, pick a duration, and the cards count down to zero, with a
   notification when the time is up.
 - **Focus timer:** focus and break rounds shown under the clock.
+- **Sleep sounds:** press M for forest rain, distant thunder, brown noise or a slow cello that
+  composes itself. They fade out after the time you choose while the clock dims.
 - **Desk window:** a small frameless clock for a corner of the screen.
 - **Your look:** twelve themes (including paper white and a true black for OLED screens) or
   your own colours, seven typefaces or any installed font, digit size, card corners and more.
@@ -71,6 +73,7 @@ Get Nightflap from the [Microsoft Store](https://apps.microsoft.com/detail/9NZLV
 |---|---|
 | ![A click on the clock shows the main actions](screenshots/store/02-bar.png) | ![The countdown](screenshots/store/03-countdown.png) |
 | ![The Paper theme, one of twelve](screenshots/store/04-light.png) | ![Themes and typefaces in Settings](screenshots/store/05-settings.png) |
+| ![Sleep sounds, with the notes under the clock](screenshots/store/06-sleep.png) | |
 
 ## Help
 
