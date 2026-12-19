@@ -13,6 +13,12 @@ focus (pomodoro) timer run on the same cards.
   <a href="https://apps.microsoft.com/detail/9NZLVKC7KNSJ?mode=direct"><img src="screenshots/badges/microsoft-store.png" alt="Get it from the Microsoft Store" height="56"></a>
 </p>
 
+<!-- screenshots:lead:begin -->
+![A flip clock for your desk](screenshots/store/01-clock.png)
+
+<p align="center">A flip clock for the Linux and Windows desktop: split-flap cards that really flip, with seconds, AM and PM or a 24 hour clock.</p>
+<!-- screenshots:lead:end -->
+
 ## Install on Linux
 
 On any Linux distribution with [snap](https://snapcraft.io/docs/installing-snapd):
@@ -49,8 +55,6 @@ Get Nightflap from the [Microsoft Store](https://apps.microsoft.com/detail/9NZLV
 (Windows 10 and 11, x64). The Store keeps it up to date. To start it when you sign in, turn on
 "Start when I log in" in its settings.
 
-![The clock with seconds and the date](screenshots/store/01-clock.png)
-
 ## Features
 
 - **Flip clock** with a real flip animation, optional seconds and a date line, in a 12 or 24
@@ -69,11 +73,13 @@ Get Nightflap from the [Microsoft Store](https://apps.microsoft.com/detail/9NZLV
 - **Stays out of the way:** a tray icon, start when you log in, and a clock that redraws only
   when a digit changes.
 
+<!-- screenshots:begin -->
 | | |
 |---|---|
-| ![A click on the clock shows the main actions](screenshots/store/02-bar.png) | ![The countdown](screenshots/store/03-countdown.png) |
-| ![The Paper theme, one of twelve](screenshots/store/04-light.png) | ![Themes and typefaces in Settings](screenshots/store/05-settings.png) |
-| ![Sleep sounds, with the notes under the clock](screenshots/store/06-sleep.png) | |
+| ![Everything one click away](screenshots/store/02-bar.png)<br>A click on the clock shows the countdown, focus timer, sleep sounds, screensaver, desk window, full screen and settings. | ![A countdown timer on the cards](screenshots/store/03-countdown.png)<br>A countdown timer on the same flip cards, with the time it ends and a notification when the time is up. |
+| ![Twelve themes, light and dark](screenshots/store/04-light.png)<br>The Paper theme, one of twelve: light themes for the day and a true black for OLED screens at night. | ![Your colours, your typeface](screenshots/store/05-settings.png)<br>Choose from twelve themes and seven typefaces, or any font on your computer, and set the weight and digit size. |
+| ![Sleep sounds under the clock](screenshots/store/06-sleep.png)<br>Sleep sounds: forest rain, distant thunder, brown noise or a slow cello, with its notes under the clock, fading out on a timer. | |
+<!-- screenshots:end -->
 
 ## Help
 
